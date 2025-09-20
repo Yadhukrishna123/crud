@@ -1,0 +1,252 @@
+/* :root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: #646cff;
+  text-decoration: inherit;
+}
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  place-items: center;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #1a1a1a;
+  cursor: pointer;
+  transition: border-color 0.25s;
+}
+button:hover {
+  border-color: #646cff;
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+  a:hover {
+    color: #747bff;
+  }
+  button {
+    background-color: #f9f9f9;
+  }
+} */
+
+
+/* .title{
+  max-width: 20%;
+} */
+.descrption {
+  width: 20%;
+  max-width: 7ch;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+
+}
+
+.modal-container {
+  display: flex;
+  margin: auto !important;
+  height: auto;
+}
+
+.modal-img {
+  width: 30%;
+}
+
+.modal-img img {
+  width: 100%;
+  height: 200px;
+}
+
+.modal-description {
+  width: 60%;
+  display: flex;
+  justify-content: center;
+  max-height: 200px !important;
+  overflow-y: auto;
+}
+
+.modal-description p {
+  margin-left: 20px;
+  width: 100%;
+
+}
+
+
+
+.login-container {
+  display: flex;
+  width: 40%;
+  margin: auto;
+  /* align-items: center; */
+  flex-direction: column;
+  margin-top: 80px;
+}
+
+
+.login-container input {
+  padding: 10px 0px;
+  border: 1px solid gray;
+  padding-left: 10px !important;
+}
+
+.login-container input:focus {
+  outline: none !important;
+}
+
+.login-container button {
+  width: 100%;
+  margin-top: 20px;
+  background-color: blue;
+  color: #fff;
+  border: none;
+  padding: 10px;
+}
+
+.add-p-button {
+  margin-right: 150px;
+}
+
+.add-p-button button {
+  padding: 7px 20px;
+  border: 1px solid gray;
+}
+
+/* popup */
+
+/* .popup {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 99;
+  /* background-color: rgb(157, 156, 155); */
+  /* display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; */
+
+.popup {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  bottom: 0;
+  z-index: 99;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.popup-content {
+  background-color: rgb(230, 230, 229);
+  width: 800px;
+  height: 500px;
+  border-radius: 5px;
+  display: flex;
+  flex-direction: column;
+  /* align-items: center;
+  justify-content: center; */
+  border: 1px solid gray;
+
+  transform: translateY(-100vh);
+  opacity: 0;
+  animation: slideDown 0.5s ease forwards;
+}
+
+@keyframes slideDown {
+  from {
+    transform: translateY(-100vh);
+    opacity: 0;
+  }
+
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* add product form */
+
+.add-product-container {
+  display: flex;
+  width: 80%;
+  margin: auto;
+  /* align-items: center; */
+  flex-direction: column;
+  margin-top: 30px;
+}
+
+/* .add-product-container label{
+  margin-left: 80px;
+} */
+.add-product-container input {
+  padding: 10px 0px;
+  border: 1px solid gray;
+  padding-left: 10px !important;
+}
+.add-product-container input:focus {
+  outline: none !important;
+}
+
+.add-product-container button{
+  margin-top: 20px;
+  padding: 8px 0px;
+  border: 1px solid silver;
+  background-color: rgb(253, 192, 116);
+}
+
+.search {
+  width: 30%;
+  margin-left: 100px;
+}
+.search input{
+  width: 100%;
+  padding: 10px 0px;
+  border: 1px solid black;
+  padding-left: 20px;
+}
+
+.search input:focus{
+  outline: none;
+}
